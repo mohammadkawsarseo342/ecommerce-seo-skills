@@ -1,0 +1,20 @@
+{
+  "_note": "Fill with real store data. Prices/availability only from your store/feed, dated. Leave unknown fields empty \u2014 skills must ask, not guess.",
+  "store_name": "",
+  "domain": "",
+  "platform": "Shopify | BigCommerce | WooCommerce | other",
+  "currency_iso4217": "",
+  "country": "",
+  "categories": [],
+  "top_products": [],
+  "shipping_policy_url": "",
+  "returns_policy_url": "",
+  "warranty": "",
+  "merchant_center_status": "not checked",
+  "search_console_access": false,
+  "analytics_access": false,
+  "competitors": [],
+  "brand_names": [],
+  "review_platform": "",
+  "notes": ""
+}

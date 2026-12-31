@@ -1,0 +1,32 @@
+{
+  "_note": "SAMPLE \u2014 fictional example only, not a real store.",
+  "store_name": "SAMPLE Trail Supply Co",
+  "domain": "example.com",
+  "platform": "Shopify",
+  "currency_iso4217": "USD",
+  "country": "US",
+  "categories": [
+    "Trail Shoes",
+    "Rain Jackets"
+  ],
+  "top_products": [
+    {
+      "name": "SAMPLE Ridge Runner Shoes",
+      "price": "129.00",
+      "availability": "in_stock",
+      "checked": "2026-12-31"
+    }
+  ],
+  "shipping_policy_url": "https://example.com/policies/shipping",
+  "returns_policy_url": "https://example.com/policies/returns",
+  "warranty": "",
+  "merchant_center_status": "not checked",
+  "search_console_access": false,
+  "analytics_access": false,
+  "competitors": [
+    "SAMPLE competitor A"
+  ],
+  "brand_names": [],
+  "review_platform": "",
+  "notes": ""
+}
